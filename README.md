@@ -2,7 +2,7 @@
 
 Live wallpapers for Windows 11, made for OLED displays.
 
-**[Download Elemental.exe](https://github.com/dukany-app/elemental-releases/releases/latest/download/Elemental.exe)** (2.6 MB)
+**[Download Elemental.exe](https://github.com/dukany-app/elemental-releases/releases/latest/download/Elemental.exe)** (2.7 MB)
 
 ![The Elemental window showing the Crystal list](images/window.png)
 
@@ -34,6 +34,16 @@ Point at any wallpaper and press **+**. With two or more, they take turns every 
 
 ![The playlist page](images/playlist.png)
 
+## Compare quickly
+
+Throw the window at the left edge of the screen, or press the arrow button at the top. It fades away and leaves a thin bar at the edge. Point at the bar and the window slides back out over whatever you are doing. Move away and it hides again. Drag it off the edge to make it a normal window.
+
+Drag the bottom right corner to make the window bigger or smaller, use **Window size** in Settings, or press Ctrl with + or −.
+
+## Two or more displays
+
+Connect another display and the wallpaper continues onto it by itself, as one picture: what leaves one screen arrives on the next. To give each display its own picture instead, choose **Separate** in Settings.
+
 ## Resolution
 
 Leave it on **Auto** and Elemental draws at the exact size of your display, whatever its shape. If the graphics chip is busy, Auto lowers the resolution a little before it ever lowers the frame rate, and raises it again when there is room. You can also choose a size yourself, up to twice the size of the display for the smoothest edges.
@@ -48,8 +58,9 @@ Leave it on **Auto** and Elemental draws at the exact size of your display, what
 
 ## Light on your PC
 
-- Drawn live by the graphics chip at 120 frames per second, with Auto adjusting itself for integrated graphics. On displays that cannot divide evenly into 120, it uses the nearest smooth rate.
-- Stops drawing when windows cover the desktop, when the PC is locked, when the display is off and, if you like, on battery.
+- Drawn live by the graphics chip at 120 frames per second, with Auto adjusting itself for integrated graphics. On displays that cannot divide evenly into 120, it uses the nearest smooth rate. You can also choose 30, 60 or the most your display can show.
+- On battery it changes to 30 frames per second by itself. In Settings you can choose full speed or a still picture instead.
+- Stops drawing when windows cover the desktop, when the PC is locked and when the display is off.
 - Ignores the mouse and keyboard. Your desktop icons work as usual.
 
 ## Install
