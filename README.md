@@ -6,7 +6,7 @@ Live wallpapers for Windows 11, made for OLED displays, with a mode for IPS.
 
 ![The Elemental window showing the Crystal list](images/window.png)
 
-Seventy-three wallpapers in fifteen lists:
+Seventy-two wallpapers in fifteen lists:
 
 - **Elements**: Fire, Water, Air, Earth, Lightning, Ice, Magma, Metal, Light, Aether
 - **Breeze**, flowing threads of light: Silk, Helix, Swell, Veil, Halo, Knot
@@ -16,30 +16,34 @@ Seventy-three wallpapers in fifteen lists:
 - **Inferno**, dark fire: Vengeance, Blackfire, Scorch, Firestorm
 - **Crystal**, cut gems and ice: Amethyst, Emerald, Ruby, Sapphire, Diamond, Frost
 - **Core**, one force with everything circling it: Wind, Smoke, Solar, Tempest
-- **Meteorite**, meteor-iron patterns as future technology: Widmanstätten, Starmetal, Reactor, Meteor Shower, Starless Meteors
+- **Meteorite**, meteor-iron patterns as future technology: Widmanstätten, Starmetal, Meteor Shower, Starless Meteors
 - **Hive**, hexagons and neon: Honeycomb, Neon Hive, Circuit, Overdrive
 - **Relic**, machined light: Hard Light, Array, Monolith, Glyphs
 - **Cyber**, networks and codes: Data Stream, Under Attack, Firewall, Cipher Wheel
-- **Electronics**, boards and chips: Traces, Mainboard, Die Shot, Oscilloscope
-- **Sketch**, chalk and pencil: Chalk Geometry, Pencil Peaks, Blueprint, Engraving
+- **Electronics**, signals and current: Signal, Coil, Processor, Light Cube
+- **Sketch**, pen, brush and thread: Harmonograph, Brushwork, String Art, Ink Mountains
 - **Pixel**, big sharp pixel art: Torchlight, Night Peaks, Deep Mine, Neon Rain, Lighthouse, Lava Falls
 
 | | |
 | --- | --- |
+| ![Ink Mountains](images/InkMountains.png) | ![Tornado](images/Tornado.png) |
+| ![Blackfire](images/Blackfire.png) | ![Hurricane](images/Hurricane.png) |
+| ![Signal](images/Signal.png) | ![Coil](images/Coil.png) |
+| ![Processor](images/Processor.png) | ![Under Attack](images/UnderAttack.png) |
+| ![Emerald](images/Emerald.png) | ![Diamond](images/Diamond.png) |
 | ![Knot](images/Knot.png) | ![Helix](images/Helix.png) |
 | ![Vortex](images/Vortex.png) | ![Magma](images/Magma.png) |
 | ![Light](images/Light.png) | ![Metal](images/Metal.png) |
-| ![Tornado](images/Tornado.png) | ![Hurricane](images/Hurricane.png) |
-| ![Under Attack](images/UnderAttack.png) | ![Mainboard](images/Mainboard.png) |
-| ![Pencil Peaks](images/PencilPeaks.png) | ![Chalk Geometry](images/ChalkGeometry.png) |
-| ![Emerald](images/Emerald.png) | ![Engraving](images/Engraving.png) |
+| ![Harmonograph](images/Harmonograph.png) | ![Firewall](images/Firewall.png) |
 | ![Night Peaks](images/NightPeaks.png) | ![Lighthouse](images/Lighthouse.png) |
 
-## Playlist
+## Playlists
 
 Point at any wallpaper and press **+**. With two or more, they take turns every hour, or every 15 minutes, 30 minutes or 3 hours. Close the window and it keeps going.
 
-![The playlist page](images/playlist.png)
+Make up to eight playlists, for example one for every day, one for business and one for college. Press **New playlist**, type a name, and switch between them on the Playlists page or from the tray icon.
+
+![The Playlists page](images/playlist.png)
 
 ## Compare quickly
 
@@ -73,7 +77,7 @@ Choose **IPS** under **Screen type** in Settings. LCD screens cannot show true b
 
 ## Light on your PC
 
-- Drawn live by the graphics chip at 120 frames per second, with Auto adjusting itself for integrated graphics. On displays that cannot divide evenly into 120, it uses the nearest smooth rate. You can also choose 30, 60 or the most your display can show.
+- Drawn live by the graphics chip at 120 frames per second, with Auto adjusting itself for integrated graphics. On displays that cannot divide evenly into 120, it uses the nearest smooth rate. You can also choose 20, 30, 60 or the most your display can show. Settings shows the frame rate it measures.
 - On battery it changes to 30 frames per second by itself. In Settings you can choose full speed or a still picture instead.
 - Stops drawing when windows cover the desktop, when the PC is locked and when the display is off.
 - Ignores the mouse and keyboard. Your desktop icons work as usual.
