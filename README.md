@@ -4,14 +4,14 @@ Live wallpapers for Windows 11, made for OLED displays, with a mode for IPS.
 
 **[Download Elemental.exe](https://github.com/dukany-app/elemental-releases/releases/latest/download/Elemental.exe)** (4 MB)
 
-![The Elemental window showing the Crystal list](images/window.png)
+![The Elemental window showing the Pixel list](images/window.png)
 
-Seventy-two wallpapers in fifteen lists:
+Seventy-six wallpapers in fifteen lists:
 
 - **Elements**: Fire, Water, Air, Earth, Lightning, Ice, Magma, Metal, Light, Aether
 - **Breeze**, flowing threads of light: Silk, Helix, Swell, Veil, Halo, Knot
 - **Rain**: Downpour, Ripples, Beneath the Rain, Rain on Glass
-- **Storm**, tornadoes and hurricanes: Tornado, Supercell, Hurricane, Waterspout
+- **Storm**, real weather with solid, lit clouds: Tornado, Supercell, Hurricane, Thunderheads
 - **Gale**, sharp wind: Vortex, Black Tide, Cyclone, Windcutter
 - **Inferno**, dark fire: Vengeance, Blackfire, Scorch, Firestorm
 - **Crystal**, cut gems and ice: Amethyst, Emerald, Ruby, Sapphire, Diamond, Frost
@@ -21,21 +21,25 @@ Seventy-two wallpapers in fifteen lists:
 - **Relic**, machined light: Hard Light, Array, Monolith, Glyphs
 - **Cyber**, networks and codes: Data Stream, Under Attack, Firewall, Cipher Wheel
 - **Electronics**, signals and current: Signal, Coil, Processor, Light Cube
-- **Sketch**, pen, brush and thread: Harmonograph, Brushwork, String Art, Ink Mountains
-- **Pixel**, big sharp pixel art: Torchlight, Night Peaks, Deep Mine, Neon Rain, Lighthouse, Lava Falls
+- **Sketch**, black-and-white comic ink: Badlands, Great Wave, Downtown, Impact
+- **Pixel**, big sharp pixel art: Torchlight, Night Peaks, Deep Mine, Neon Rain, Lighthouse, Lava Falls, Winter Cabin, Sky Ruins, Clockwork, Glow Garden
 
 | | |
 | --- | --- |
-| ![Ink Mountains](images/InkMountains.png) | ![Tornado](images/Tornado.png) |
-| ![Blackfire](images/Blackfire.png) | ![Hurricane](images/Hurricane.png) |
-| ![Signal](images/Signal.png) | ![Coil](images/Coil.png) |
+| ![Badlands](images/Badlands.png) | ![Downtown](images/Downtown.png) |
+| ![Tornado](images/Tornado.png) | ![Supercell](images/Supercell.png) |
+| ![Winter Cabin](images/WinterCabin.png) | ![Clockwork](images/Clockwork.png) |
+| ![Neon Rain](images/NeonRain.png) | ![Sky Ruins](images/SkyRuins.png) |
+| ![Great Wave](images/GreatWave.png) | ![Impact](images/Impact.png) |
+| ![Hurricane](images/Hurricane.png) | ![Thunderheads](images/Thunderheads.png) |
+| ![Glow Garden](images/GlowGarden.png) | ![Lava Falls](images/LavaFalls.png) |
+| ![Night Peaks](images/NightPeaks.png) | ![Lighthouse](images/Lighthouse.png) |
+| ![Deep Mine](images/DeepMine.png) | ![Torchlight](images/Torchlight.png) |
+| ![Blackfire](images/Blackfire.png) | ![Signal](images/Signal.png) |
 | ![Processor](images/Processor.png) | ![Under Attack](images/UnderAttack.png) |
 | ![Emerald](images/Emerald.png) | ![Diamond](images/Diamond.png) |
 | ![Knot](images/Knot.png) | ![Helix](images/Helix.png) |
 | ![Vortex](images/Vortex.png) | ![Magma](images/Magma.png) |
-| ![Light](images/Light.png) | ![Metal](images/Metal.png) |
-| ![Harmonograph](images/Harmonograph.png) | ![Firewall](images/Firewall.png) |
-| ![Night Peaks](images/NightPeaks.png) | ![Lighthouse](images/Lighthouse.png) |
 
 ## Playlists
 
@@ -68,7 +72,7 @@ Leave it on **Auto** and Elemental draws at the exact size of your display, what
 ## Made for OLED
 
 - Backgrounds are true black, so those pixels are off.
-- Average light stays under 2.5% of a full white screen in every wallpaper at normal brightness.
+- Average light stays under 2.5% of a full white screen at normal brightness. The black-and-white Sketch list has more white in it and stays under 4%.
 - Objects sit in the exact middle, but they turn, their lights move, and the picture drifts by half a percent, so the load is shared between pixels.
 
 ## On an IPS or other LCD display
