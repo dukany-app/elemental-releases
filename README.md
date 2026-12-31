@@ -2,26 +2,37 @@
 
 Live wallpapers for Windows 11, made for OLED displays.
 
-**[Download Elemental.exe](https://github.com/dukany-app/elemental-releases/releases/latest/download/Elemental.exe)** (1.5 MB)
+**[Download Elemental.exe](https://github.com/dukany-app/elemental-releases/releases/latest/download/Elemental.exe)** (2.6 MB)
 
-![The Elemental window showing the Hive list](images/window.png)
+![The Elemental window showing the Crystal list](images/window.png)
 
-Thirty wallpapers in six lists:
+Fifty wallpapers in ten lists:
 
 - **Elements**: Fire, Water, Air, Earth, Lightning, Ice, Magma, Metal, Light, Aether
+- **Rain**: Downpour, Ripples, Beneath the Rain, Rain on Glass
 - **Gale**, sharp wind: Jetstream, Black Tide, Cyclone, Windcutter
 - **Inferno**, dark fire: Vengeance, Blackfire, Scorch, Firestorm
-- **Meteorite**, patterns from inside iron meteorites: Widmanstätten, Pallasite, Blued Iron, Meteor Shower
+- **Crystal**, cut gems and ice: Amethyst, Emerald, Ruby, Sapphire, Diamond, Frost
+- **Core**, one force with everything circling it: Wind, Smoke, Solar, Tempest
+- **Meteorite**, meteor-iron patterns as future technology: Widmanstätten, Starmetal, Reactor, Meteor Shower
 - **Hive**, hexagons and neon: Honeycomb, Neon Hive, Circuit, Overdrive
 - **Relic**, machined light: Hard Light, Array, Monolith, Glyphs
+- **Pixel**, big sharp pixel art: Torchlight, Night Peaks, Deep Mine, Neon Rain, Portal, Lava Falls
 
 | | |
 | --- | --- |
-| ![Black Tide](images/BlackTide.png) | ![Cyclone](images/Cyclone.png) |
-| ![Vengeance](images/Vengeance.png) | ![Firestorm](images/Firestorm.png) |
-| ![Widmanstätten](images/Widmanstatten.png) | ![Pallasite](images/Pallasite.png) |
-| ![Honeycomb](images/Honeycomb.png) | ![Neon Hive](images/NeonHive.png) |
-| ![Array](images/Array.png) | ![Monolith](images/Monolith.png) |
+| ![Lightning](images/Lightning.png) | ![Beneath the Rain](images/BeneaththeRain.png) |
+| ![Amethyst](images/Amethyst.png) | ![Emerald](images/Emerald.png) |
+| ![Wind Core](images/WindCore.png) | ![Solar Core](images/SolarCore.png) |
+| ![Vengeance](images/Vengeance.png) | ![Black Tide](images/BlackTide.png) |
+| ![Reactor](images/Reactor.png) | ![Widmanstätten](images/Widmanstatten.png) |
+| ![Torchlight](images/Torchlight.png) | ![Neon Rain](images/NeonRain.png) |
+
+## Playlist
+
+Point at any wallpaper and press **+**. With two or more, they take turns every hour, or every 15 minutes, 30 minutes or 3 hours. Close the window and it keeps going.
+
+![The playlist page](images/playlist.png)
 
 ## Resolution
 
