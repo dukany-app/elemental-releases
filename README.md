@@ -2,31 +2,38 @@
 
 Live wallpapers for Windows 11, made for OLED displays, with a mode for IPS.
 
-**[Download Elemental.exe](https://github.com/dukany-app/elemental-releases/releases/latest/download/Elemental.exe)** (2.9 MB)
+**[Download Elemental.exe](https://github.com/dukany-app/elemental-releases/releases/latest/download/Elemental.exe)** (4 MB)
 
 ![The Elemental window showing the Crystal list](images/window.png)
 
-Fifty-one wallpapers in ten lists:
+Seventy-three wallpapers in fifteen lists:
 
 - **Elements**: Fire, Water, Air, Earth, Lightning, Ice, Magma, Metal, Light, Aether
+- **Breeze**, flowing threads of light: Silk, Helix, Swell, Veil, Halo, Knot
 - **Rain**: Downpour, Ripples, Beneath the Rain, Rain on Glass
-- **Gale**, sharp wind: Jetstream, Black Tide, Cyclone, Windcutter
+- **Storm**, tornadoes and hurricanes: Tornado, Supercell, Hurricane, Waterspout
+- **Gale**, sharp wind: Vortex, Black Tide, Cyclone, Windcutter
 - **Inferno**, dark fire: Vengeance, Blackfire, Scorch, Firestorm
 - **Crystal**, cut gems and ice: Amethyst, Emerald, Ruby, Sapphire, Diamond, Frost
 - **Core**, one force with everything circling it: Wind, Smoke, Solar, Tempest
 - **Meteorite**, meteor-iron patterns as future technology: Widmanstätten, Starmetal, Reactor, Meteor Shower, Starless Meteors
 - **Hive**, hexagons and neon: Honeycomb, Neon Hive, Circuit, Overdrive
 - **Relic**, machined light: Hard Light, Array, Monolith, Glyphs
-- **Pixel**, big sharp pixel art: Torchlight, Night Peaks, Deep Mine, Neon Rain, Portal, Lava Falls
+- **Cyber**, networks and codes: Data Stream, Under Attack, Firewall, Cipher Wheel
+- **Electronics**, boards and chips: Traces, Mainboard, Die Shot, Oscilloscope
+- **Sketch**, chalk and pencil: Chalk Geometry, Pencil Peaks, Blueprint, Engraving
+- **Pixel**, big sharp pixel art: Torchlight, Night Peaks, Deep Mine, Neon Rain, Lighthouse, Lava Falls
 
 | | |
 | --- | --- |
-| ![Lightning](images/Lightning.png) | ![Beneath the Rain](images/BeneaththeRain.png) |
-| ![Amethyst](images/Amethyst.png) | ![Emerald](images/Emerald.png) |
-| ![Wind Core](images/WindCore.png) | ![Solar Core](images/SolarCore.png) |
-| ![Vengeance](images/Vengeance.png) | ![Black Tide](images/BlackTide.png) |
-| ![Reactor](images/Reactor.png) | ![Widmanstätten](images/Widmanstatten.png) |
-| ![Torchlight](images/Torchlight.png) | ![Neon Rain](images/NeonRain.png) |
+| ![Knot](images/Knot.png) | ![Helix](images/Helix.png) |
+| ![Vortex](images/Vortex.png) | ![Magma](images/Magma.png) |
+| ![Light](images/Light.png) | ![Metal](images/Metal.png) |
+| ![Tornado](images/Tornado.png) | ![Hurricane](images/Hurricane.png) |
+| ![Under Attack](images/UnderAttack.png) | ![Mainboard](images/Mainboard.png) |
+| ![Pencil Peaks](images/PencilPeaks.png) | ![Chalk Geometry](images/ChalkGeometry.png) |
+| ![Emerald](images/Emerald.png) | ![Engraving](images/Engraving.png) |
+| ![Night Peaks](images/NightPeaks.png) | ![Lighthouse](images/Lighthouse.png) |
 
 ## Playlist
 
@@ -36,7 +43,11 @@ Point at any wallpaper and press **+**. With two or more, they take turns every 
 
 ## Compare quickly
 
-Throw the window at the left edge of the screen, or press the arrow button at the top. It fades away and leaves a thin bar at the edge. Point at the bar and the window slides back out over whatever you are doing. Move away and it hides again. Drag it off the edge to make it a normal window.
+Throw the window at the left edge of the screen, or press the arrow button at the top. It turns into a slim panel from the top of the screen to the bottom. The button at the top opens the menu of lists, and the wallpapers of the list you pick are underneath. Click one and the panel slides away, leaving a thin bar at the edge. Point at the bar to bring it back.
+
+![The side panel](images/panel.png)
+
+To get the normal window back, press the button beside the menu or pull the panel off the edge by its top.
 
 Drag the bottom right corner to make the window bigger or smaller, use **Window size** in Settings, or press Ctrl with + or −.
 
