@@ -6,7 +6,7 @@ Live wallpapers for Windows 11, made for OLED displays.
 
 ![The Elemental window showing the Crystal list](images/window.png)
 
-Fifty wallpapers in ten lists:
+Fifty-one wallpapers in ten lists:
 
 - **Elements**: Fire, Water, Air, Earth, Lightning, Ice, Magma, Metal, Light, Aether
 - **Rain**: Downpour, Ripples, Beneath the Rain, Rain on Glass
@@ -14,7 +14,7 @@ Fifty wallpapers in ten lists:
 - **Inferno**, dark fire: Vengeance, Blackfire, Scorch, Firestorm
 - **Crystal**, cut gems and ice: Amethyst, Emerald, Ruby, Sapphire, Diamond, Frost
 - **Core**, one force with everything circling it: Wind, Smoke, Solar, Tempest
-- **Meteorite**, meteor-iron patterns as future technology: Widmanstätten, Starmetal, Reactor, Meteor Shower
+- **Meteorite**, meteor-iron patterns as future technology: Widmanstätten, Starmetal, Reactor, Meteor Shower, Starless Meteors
 - **Hive**, hexagons and neon: Honeycomb, Neon Hive, Circuit, Overdrive
 - **Relic**, machined light: Hard Light, Array, Monolith, Glyphs
 - **Pixel**, big sharp pixel art: Torchlight, Night Peaks, Deep Mine, Neon Rain, Portal, Lava Falls
