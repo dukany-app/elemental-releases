@@ -1,8 +1,8 @@
 # Elemental
 
-Live wallpapers for Windows 11, made for OLED displays.
+Live wallpapers for Windows 11, made for OLED displays, with a mode for IPS.
 
-**[Download Elemental.exe](https://github.com/dukany-app/elemental-releases/releases/latest/download/Elemental.exe)** (2.7 MB)
+**[Download Elemental.exe](https://github.com/dukany-app/elemental-releases/releases/latest/download/Elemental.exe)** (2.9 MB)
 
 ![The Elemental window showing the Crystal list](images/window.png)
 
@@ -54,7 +54,11 @@ Leave it on **Auto** and Elemental draws at the exact size of your display, what
 
 - Backgrounds are true black, so those pixels are off.
 - Average light stays under 2.5% of a full white screen in every wallpaper at normal brightness.
-- Nothing stands still. The picture also drifts slowly as a whole, so no pixel carries the same load for long.
+- Objects sit in the exact middle, but they turn, their lights move, and the picture drifts by half a percent, so the load is shared between pixels.
+
+## On an IPS or other LCD display
+
+Choose **IPS** under **Screen type** in Settings. LCD screens cannot show true black, so every wallpaper gets a deep background colour of its own, with brighter light and richer colour. The slow drift that protects OLED is switched off.
 
 ## Light on your PC
 
