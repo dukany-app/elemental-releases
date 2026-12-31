@@ -19,8 +19,8 @@ Seventy-six wallpapers in fifteen lists:
 - **Meteorite**, meteor-iron patterns as future technology: Widmanstätten, Starmetal, Meteor Shower, Starless Meteors
 - **Hive**, hexagons and neon: Honeycomb, Neon Hive, Circuit, Overdrive
 - **Relic**, machined light: Hard Light, Array, Monolith, Glyphs
-- **Cyber**, networks and codes: Data Stream, Under Attack, Firewall, Cipher Wheel
-- **Electronics**, signals and current: Signal, Coil, Processor, Light Cube
+- **Cyber**, networks and codes: Data Stream, Mainframe, Firewall, Cipher Wheel
+- **Electronics**, signals and current: Signal, Nixie Clock (shows the real time), Processor, Laser Loom
 - **Sketch**, black-and-white comic ink: Badlands, Great Wave, Downtown, Impact
 - **Pixel**, big sharp pixel art: Torchlight, Night Peaks, Deep Mine, Neon Rain, Lighthouse, Lava Falls, Winter Cabin, Sky Ruins, Clockwork, Glow Garden
 
@@ -36,10 +36,15 @@ Seventy-six wallpapers in fifteen lists:
 | ![Night Peaks](images/NightPeaks.png) | ![Lighthouse](images/Lighthouse.png) |
 | ![Deep Mine](images/DeepMine.png) | ![Torchlight](images/Torchlight.png) |
 | ![Blackfire](images/Blackfire.png) | ![Signal](images/Signal.png) |
-| ![Processor](images/Processor.png) | ![Under Attack](images/UnderAttack.png) |
+| ![Processor](images/Processor.png) | ![Mainframe](images/Mainframe.png) |
+| ![Nixie Clock](images/NixieClock.png) | ![Laser Loom](images/LaserLoom.png) |
 | ![Emerald](images/Emerald.png) | ![Diamond](images/Diamond.png) |
 | ![Knot](images/Knot.png) | ![Helix](images/Helix.png) |
 | ![Vortex](images/Vortex.png) | ![Magma](images/Magma.png) |
+
+## Play a list
+
+Press the play button at the right end of any list in the menu, or **Play this list** beside its name. The wallpapers of that list take turns, round and round, every hour or as often as you choose. It keeps going after you close the window and after a restart. Press the button again to stop.
 
 ## Playlists
 
@@ -51,7 +56,7 @@ Make up to eight playlists, for example one for every day, one for business and 
 
 ## Compare quickly
 
-Throw the window at the left edge of the screen, or press the arrow button at the top. It turns into a slim panel from the top of the screen to the bottom. The button at the top opens the menu of lists, and the wallpapers of the list you pick are underneath. Click one and the panel slides away, leaving a thin bar at the edge. Point at the bar to bring it back.
+Throw the window at the left edge of the screen, or press the arrow button at the top. It turns into a slim panel from the top of the screen to the bottom. The button at the top opens the menu of lists, the play button beside it plays the open list, and the wallpapers of the list you pick are underneath. Click one and the panel slides away, leaving a thin bar at the edge. Point at the bar to bring it back.
 
 ![The side panel](images/panel.png)
 
