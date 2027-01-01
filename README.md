@@ -56,11 +56,17 @@ Make up to eight playlists, for example one for every day, one for business and 
 
 ## Compare quickly
 
-Throw the window at the left edge of the screen, or press the arrow button at the top. It turns into a slim panel from the top of the screen to the bottom. The button at the top opens the menu of lists, the play button beside it plays the open list, and the wallpapers of the list you pick are underneath. Click one and the panel slides away, leaving a thin bar at the edge. Point at the bar to bring it back.
+Throw the window at the left edge of the screen, or press the arrow button at the top. It turns into a slim panel from the top of the screen to the bottom, with every list on the left and its wallpapers beside them.
+
+- Point at a list to open it.
+- Point at a wallpaper and it is on your desktop right away. Move along the list and the desktop follows.
+- Click to keep the one you like. Move away without a click and your own wallpaper comes back.
+
+The panel stays open as long as the cursor is on it, then leaves a thin bar at the edge. Point at the bar to bring it back. With the keyboard, up and down try wallpapers, left and right change the list and Enter keeps one.
 
 ![The side panel](images/panel.png)
 
-To get the normal window back, press the button beside the menu or pull the panel off the edge by its top.
+To get the normal window back, press the button at its top right or pull the panel off the edge by its top.
 
 Drag the bottom right corner to make the window bigger or smaller, use **Window size** in Settings, or press Ctrl with + or −.
 
