@@ -4,9 +4,9 @@ Live wallpapers for Windows 11, made for OLED displays, with a mode for IPS.
 
 **[Download Elemental.exe](https://github.com/dukany-app/elemental-releases/releases/latest/download/Elemental.exe)** (6 MB)
 
-![The Elemental window showing the Cyber list](images/window.png)
+![The Elemental window showing the Games list](images/window.png)
 
-A hundred and six wallpapers in twenty-one lists:
+A hundred and fourteen wallpapers in twenty-one lists:
 
 - **Elements**: Fire, Water, Air, Earth, Lightning, Ice, Magma, Metal, Light, Aether
 - **Breeze**, flowing threads of light: Silk, Helix, Swell, Veil, Halo, Infinity
@@ -27,11 +27,15 @@ A hundred and six wallpapers in twenty-one lists:
 - **Premium**: Grand Complication (a skeleton watch that shows the real time), Kintsugi, Orrery, Arabesque
 - **3D Printing**: Vase Mode, Gyroid, First Layer, Resin
 - **Cars**: Wind Tunnel, Light Trails, Redline, Night Drive
-- **Games**: Block Stack, Brick Breaker, Maze, Voxel Isles
+- **Games**, which play themselves: Minesweeper, Block Stack, Gem Match, Merge, Pipe Works, Light Walls, Rock Field, Pinball, Rally, Brick Breaker, Maze, Voxel Isles
 - **Movies**: Secret Agent, Hyperspace, Noir, Countdown
 
 | | |
 | --- | --- |
+| ![Minesweeper](images/Minesweeper.png) | ![Merge](images/Merge.png) |
+| ![Pipe Works](images/PipeWorks.png) | ![Light Walls](images/LightWalls.png) |
+| ![Gem Match](images/GemMatch.png) | ![Pinball](images/Pinball.png) |
+| ![Rock Field](images/RockField.png) | ![Rally](images/Rally.png) |
 | ![Grand Complication](images/GrandComplication.png) | ![Kintsugi](images/Kintsugi.png) |
 | ![Arabesque](images/Arabesque.png) | ![Orrery](images/Orrery.png) |
 | ![Tornado](images/Tornado.png) | ![Thunderheads](images/Thunderheads.png) |
@@ -65,11 +69,13 @@ A hundred and six wallpapers in twenty-one lists:
 
 ## Play a list
 
-Press the play button at the right end of any list in the menu, or **Play this list** beside its name. The wallpapers of that list take turns, round and round, every hour or as often as you choose. It keeps going after you close the window and after a restart. Press the button again to stop. **Settings > Playing** can also shuffle them.
+Press the play button at the right end of any list in the menu, or **Play this list** beside its name. The wallpapers of that list take turns, round and round, every hour or as often as you choose. It keeps going after you close the window and after a restart. Press the button again to stop.
+
+Choose **In order** or **Random** beside the play button. Random is a surprise each time, and no wallpaper comes back before all the others had their turn.
 
 ## Playlists
 
-Point at any wallpaper and press **+**. With two or more, they take turns every hour, or every 15 minutes, 30 minutes or 3 hours. Close the window and it keeps going.
+Point at any wallpaper and press **+**. With two or more, they take turns every hour, or every 15 minutes, 30 minutes or 3 hours, **In order** or at **Random**. Close the window and it keeps going.
 
 Make up to eight playlists, for example one for every day, one for business and one for college. Press **New playlist**, type a name, and switch between them on the Playlists page or from the tray icon.
 
@@ -87,7 +93,7 @@ The panel stays open as long as the cursor is on it, then leaves a thin bar at t
 
 ![The side panel](images/panel.png)
 
-To get the normal window back, press the button at its top right or pull the panel off the edge.
+At the top right of the panel, the X closes it completely: no bar stays at the edge, and the wallpaper goes on in the background. Open Elemental again from its tray icon. The button beside the X turns the panel back into a normal window, and so does pulling it off the edge.
 
 ## The window
 
